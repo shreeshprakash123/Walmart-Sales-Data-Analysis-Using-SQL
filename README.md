@@ -250,8 +250,4 @@ identify patterns in customer spending and product ratings.
 The findings describe the supplied sample dataset.
 
 ## Reference
-
-This guided project is based on the GeeksforGeeks
-Walmart Sales Data Analysis tutorial.
-
-[GeeksforGeeks Project](https://www.geeksforgeeks.org/sql/walmert-sales-data-analysis-using-sql/)
+GeeksforGeeks
